@@ -39,12 +39,15 @@ The `BEEP_VOICE` build argument sets the `voice` key. This key does not change t
 
 ## Compose
 
+`docker-compose.yml` names the `latest` tag. The `docker` workflow pushes this tag from the `master` branch and not from the `dev` branch.
+Before a stable release, the registry can have no `latest` tag.
+When the tag is missing, change the `image` line to `ghcr.io/openvoiceos/ovos-tts-plugin-beepspeak:dev` or to the name of your own build.
+Then start the container:
+
 ```bash
 docker compose up
 ```
 
-`docker-compose.yml` names the `latest` tag, which the `docker` workflow pushes from the `master` branch.
-To run the `dev` image or your own build, change the `image` line to that name.
 The compose file checks the health of the container with the `/status` route.
 
 ## Change a setting in the container

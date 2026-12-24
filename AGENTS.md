@@ -52,5 +52,5 @@ python3 docs/check_examples.py
 
 - Do not edit `version.py` by hand. Keep its `START_VERSION_BLOCK` and `END_VERSION_BLOCK` markers.
 - Give each pull request title a conventional commit prefix. The release workflows use it.
-- `readme` in `pyproject.toml` must name the README file that exists, or the build fails.
+- `readme` in `pyproject.toml` must name the README file that exists. setuptools gives only a warning for a missing file, and the PyPI page then has no description.
 - Run `python3 docs/check_examples.py` after you change a default, a sound file, the Docker files or a table.
