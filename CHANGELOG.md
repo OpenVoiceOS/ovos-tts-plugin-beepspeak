@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.1a3](https://github.com/OpenVoiceOS/ovos-tts-plugin-beepspeak/tree/0.1.1a3) (2026-12-26)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-beepspeak/compare/0.1.1a2...0.1.1a3)
+
+**Merged pull requests:**
+
+- docs: rewrite the README and add a docs folder [\#30](https://github.com/OpenVoiceOS/ovos-tts-plugin-beepspeak/pull/30) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.1.1a2](https://github.com/OpenVoiceOS/ovos-tts-plugin-beepspeak/tree/0.1.1a2) (2026-12-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-tts-plugin-beepspeak/compare/0.1.1a1...0.1.1a2)
